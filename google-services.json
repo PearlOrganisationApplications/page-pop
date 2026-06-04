@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "595911756781",
+    "project_id": "rollings-note",
+    "storage_bucket": "rollings-note.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:595911756781:android:0e2f7ab3660fcea7c575e4",
+        "android_client_info": {
+          "package_name": "com.pearl.rollingnotes"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAjITlINqzA8uMKlsdS_CHNJkWnrfQWaDU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

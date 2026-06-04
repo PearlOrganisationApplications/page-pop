@@ -1,0 +1,38 @@
+[
+    {
+        "id": 1,
+        "title": "The Lord of the Rings",
+        "author": "J.R.R. Tolkien",
+        "price": 19.99,
+        "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1566425108l/33.jpg"
+    },
+    {
+        "id": 2,
+        "title": "To Kill a Mockingbird",
+        "author": "Harper Lee",
+        "price": 14.99,
+        "cover": "https://www.penguinrandomhouse.co.za/sites/penguinbooks.co.za/files/cover/9781785151552.jpg"
+
+    },
+    {
+        "id": 3,
+        "title": "1984",
+        "author": "George Orwell",
+        "price": 9.99,
+        "cover": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1650530916i/58015557.jpg"
+    },
+    {
+        "id": 4,
+        "title": "The Great Gatsby",
+        "author": "F. Scott Fitzgerald",
+        "price": 12.99,
+        "cover": "https://m.media-amazon.com/images/I/81TLiZrasVL._UF1000,1000_QL80_.jpg"
+    },
+    {
+        "id":5,
+        "title": "Pride and Prejudice",
+        "author": "Jane Austen",
+        "price": 10.99,
+        "cover": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p16161151_b_v10_aa.jpg"
+    }
+]
